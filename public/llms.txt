@@ -1,0 +1,10 @@
+# ThoriShield
+
+> An interactive 3D engineering teardown and five ISO-style CAD drawing sheets explaining a concept 10 MW(e) molten-salt thorium micro-reactor in a 40-foot shipping container.
+
+## Routes
+- `/`: 11-act scrollytelling 3D teardown covering hero exterior, 13-part explode tour, 150 atm vs 1 atm comparison, liquid-drop nuclear fission, heat transport, thorium breeding chain, self-regulation, freeze-plug Cut the Power passive drain, HEA alloy skin, honest trade-offs, and history.
+- `/explore`: Full-screen 3D inspector with 13-part drawer, explode slider, X/Y/Z/Wedge section cuts, CAD Dark/Paper edges, flow particles, function colours, and Cut the Power simulation.
+- `/drawings`: Five A3 engineering drawing sheets (`TS-DWG-01` to `TS-DWG-05`) generated programmatically from `src/model/params.ts`.
+- `/reference`: Dual reading-level glossary of 18 terms, hanging-indent primary bibliography, and project disclosures.
+- `/text`: Full plain-text transcript in both Kid and Engineer reading levels.

@@ -1,0 +1,26 @@
+:root {
+  --void: #07080a;
+  --carbon: #0d0f12;
+  --graphite: #16191e;
+  --steel: #232830;
+  --bone: #ece9e2;
+  --mist: #8e98a4;
+  --line-hairline: rgba(236, 233, 226, 0.14);
+  --line-strong: rgba(236, 233, 226, 0.32);
+
+  --molten: #ff8a1f;
+  --molten-hot: #ff4a12;
+  --molten-core: #ffd08a;
+  --ice: #8ec3e6;
+  --safe: #a6e36e;
+  --alert: #ff5148;
+
+  --paper: #f3f1ea;
+  --ink: #0b0c0e;
+
+  --font-display: 'Big Shoulders Display Variable', 'Big Shoulders Display', sans-serif;
+  --font-sans: 'Hanken Grotesk Variable', 'Hanken Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}

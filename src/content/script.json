@@ -1,0 +1,362 @@
+{
+  "loaderLabel": "LOADING THE MACHINE",
+  "footnote": "Concept design values, not measurements.",
+  "acts": [
+    {
+      "id": "act-01",
+      "index": 1,
+      "title": "HERO",
+      "vh": 120,
+      "backdropWords": ["A POWER PLANT", "IN A BOX."],
+      "kid": "This is a nuclear power plant. It fits inside a shipping container. A truck can carry it to the coldest, farthest places on Earth.",
+      "engineer": "ThoriShield is a concept 10 MW(e) molten-salt thorium micro-reactor in a 40-foot ISO container, designed to run 20 years without refuelling.",
+      "stats": [
+        { "value": "10 MW", "label": "ELECTRIC POWER (TARGET)", "concept": false },
+        { "value": "20 YEARS", "label": "WITHOUT REFUELLING (TARGET)", "concept": false },
+        { "value": "1 ATM", "label": "CORE PRESSURE (ABOUT)", "concept": false },
+        { "value": "40 FT", "label": "CONTAINER", "concept": false }
+      ],
+      "cta": "SCROLL TO OPEN IT"
+    },
+    {
+      "id": "act-02",
+      "index": 2,
+      "title": "OPEN IT UP",
+      "vh": 720,
+      "backdropWords": ["13 PARTS"],
+      "kid": "Heat comes from splitting atoms. Everything else in this machine just carries that heat away and turns it into electricity.",
+      "engineer": "A liquid-fuel reactor, a heat exchanger, a coolant loop, a turbine and generator, and a safety system that needs no power.",
+      "cards": [
+        {
+          "num": "01",
+          "partNo": "TS-100",
+          "name": "HOUSING",
+          "kid": "A strong steel box the same size as the ones on cargo ships. Any truck or ship can carry it.",
+          "engineer": "ISO 40 ft container shell, 12,192 x 2,438 x 2,591 mm, weathering steel.",
+          "spec": "12.2 x 2.4 x 2.6 M",
+          "concept": false
+        },
+        {
+          "num": "02",
+          "partNo": "TS-200",
+          "name": "RADIATION SHIELD",
+          "kid": "Thick walls of steel and heavy concrete keep the invisible rays inside.",
+          "engineer": "Layered shield, 300 mm: steel 50, dense concrete 200, steel 50.",
+          "spec": "300 MM LAYERS",
+          "concept": true
+        },
+        {
+          "num": "03",
+          "partNo": "TS-300",
+          "name": "REACTOR VESSEL",
+          "kid": "The big tank where the fuel lives and makes heat.",
+          "engineer": "Diameter 1.3 m, 20 mm stainless shell, elliptical heads, bolted lid with 36 studs.",
+          "spec": "DIA 1.3 M, 36 STUDS",
+          "concept": true
+        },
+        {
+          "num": "04",
+          "partNo": "TS-400",
+          "name": "ALLOY LINER",
+          "kid": "A super-tough skin inside the tank. Hot salt is very good at eating metal.",
+          "engineer": "6 mm 3D-printed Ni-Mo-Cr high-entropy alloy. Unproven: this is what the test is for.",
+          "spec": "6 MM",
+          "concept": true
+        },
+        {
+          "num": "05",
+          "partNo": "TS-500",
+          "name": "FUEL SALT",
+          "kid": "The fuel is a glowing liquid: hot salt with thorium dissolved in it.",
+          "engineer": "Molten fluoride salt with Th-232 and a low-enriched uranium seed, about 700 C at about 1 atm.",
+          "spec": "ABOUT 700 C",
+          "concept": true
+        },
+        {
+          "num": "06",
+          "partNo": "TS-600",
+          "name": "FUEL PUMP",
+          "kid": "A pump keeps the glowing liquid moving.",
+          "engineer": "Vertical in-line pump circulating fuel salt through the heat exchanger.",
+          "spec": "DN100",
+          "concept": true
+        },
+        {
+          "num": "07",
+          "partNo": "TS-700",
+          "name": "HEAT EXCHANGER",
+          "kid": "A bundle of thin pipes inside a big pipe. Heat jumps from the glowing salt to the coolant, but the two liquids never touch.",
+          "engineer": "Shell-and-tube: fuel salt on the shell side, nanofluid in the tubes, two tube passes. The 37-tube bundle shown is representative only.",
+          "spec": "37 TUBES SHOWN (REPRESENTATIVE)",
+          "concept": false
+        },
+        {
+          "num": "08",
+          "partNo": "TS-800",
+          "name": "COOLANT LOOP",
+          "kid": "A second loop of liquid metal carries the heat away. Tiny specks in it help it grab heat faster.",
+          "engineer": "Liquid-metal nanofluid with boron-nitride nanoparticles, kept outside the core because boron-10 absorbs neutrons. Target: about 2x the heat-transfer coefficient.",
+          "spec": "ABOUT 2X HEAT TRANSFER (TARGET)",
+          "concept": false
+        },
+        {
+          "num": "09",
+          "partNo": "TS-900",
+          "name": "TURBINE AND GENERATOR",
+          "kid": "Hot fluid spins a wheel. The wheel spins a generator. The generator makes electricity.",
+          "engineer": "Working-fluid heater, turbine, and generator, with air-cooled heat rejection on the roof. Cycle still under study.",
+          "spec": "10 MW ELECTRIC (TARGET)",
+          "concept": false
+        },
+        {
+          "num": "10",
+          "partNo": "TS-A00",
+          "name": "FREEZE PLUG",
+          "kid": "A plug of frozen salt holds the fuel in. A fan keeps it frozen. No fan, no frozen plug.",
+          "engineer": "A finned jacket cools a salt plug in the drain line. On power loss the plug remelts and the drain opens.",
+          "spec": "FAN-HELD",
+          "concept": true
+        },
+        {
+          "num": "11",
+          "partNo": "TS-C00",
+          "name": "DRAIN TANKS",
+          "kid": "Skinny tanks under the ground. If the plug melts, the fuel slides down here and the reaction stops.",
+          "engineer": "Six slender, widely spaced tanks keep the fuel subcritical and are cooled by air through a chimney.",
+          "spec": "6 TANKS",
+          "concept": true
+        },
+        {
+          "num": "12",
+          "partNo": "TS-B00",
+          "name": "WASTE MODULE",
+          "kid": "A separate cooling block for used fuel. Metal pipes and fins cool it with no pump.",
+          "engineer": "Spent-fuel block with sealed heat pipes carrying decay heat to air-cooled fins.",
+          "spec": "12 HEAT PIPES",
+          "concept": true
+        },
+        {
+          "num": "13",
+          "partNo": "TS-D00",
+          "name": "SENSORS AND CONTROL",
+          "kid": "The eyes and brain. Sensors watch the temperatures and tell the operators what is going on.",
+          "engineer": "Thermocouples, level probes, and a control cabinet with a status panel.",
+          "spec": "",
+          "concept": false
+        }
+      ]
+    },
+    {
+      "id": "act-03",
+      "index": 3,
+      "title": "WHY NOT JUST USE WATER?",
+      "vh": 150,
+      "backdropWords": ["150"],
+      "kid": [
+        "Most nuclear plants use water. Water boils easily, so they squeeze it hard to keep it liquid: about 150 times the pressure of the air around us. That is like 70 car tires at once (an estimate). A thick steel vessel has to hold it in.",
+        "ThoriShield uses a liquid salt that stays liquid at normal air pressure. No squeezing. No big pressure vessel to burst."
+      ],
+      "engineer": [
+        "Light water reactors run near 150 atm to keep water liquid at about 300 C, so they need a heavy pressure vessel and containment. Solid fuel also needs pumped cooling after shutdown (decay heat), which is what failed at Fukushima in 2011 and, in a different way, at Three Mile Island in 1979.",
+        "A liquid fluoride-salt core stays liquid at about 1 atm, so there is no high-pressure boundary to rupture, and the fuel can drain by gravity."
+      ]
+    },
+    {
+      "id": "act-04",
+      "index": 4,
+      "title": "SPLIT AN ATOM",
+      "vh": 200,
+      "backdropWords": ["SPLIT"],
+      "partA": {
+        "buttonLabel": "FIRE A NEUTRON",
+        "labels": ["URANIUM-233 (OR U-235)", "NEUTRON", "TWO FRAGMENTS", "HEAT"],
+        "kid": "A tiny particle called a neutron hits a heavy atom. The atom wobbles like a drop of water, then splits in two. It lets out heat and two or three new neutrons.",
+        "engineer": "A neutron is absorbed by a fissile nucleus (U-233 or U-235). It deforms and fissions into two fragments, releasing about 200 MeV, mostly as heat, plus 2 to 3 prompt neutrons."
+      },
+      "partB": {
+        "modes": [
+          { "id": "fizzles", "label": "FIZZLES  k < 1" },
+          { "id": "steady", "label": "STEADY  k = 1" },
+          { "id": "runaway", "label": "RUNAWAY  k > 1" }
+        ],
+        "stepLabel": "STEP",
+        "pauseLabel": "PAUSE",
+        "kid": "Those new neutrons hit more atoms. That is a chain reaction. Steady power means each split causes exactly one more split. Fewer and it fizzles out. More and it runs away.",
+        "engineer": "Steady operation needs an effective multiplication factor k = 1. Below 1 the chain dies out; above 1 power rises, unless negative feedback stops it."
+      }
+    },
+    {
+      "id": "act-05",
+      "index": 5,
+      "title": "FOLLOW THE HEAT",
+      "vh": 200,
+      "backdropWords": ["HEAT"],
+      "counterLabel": "TARGET",
+      "scaleBar": "ABOUT 700 C",
+      "scaleBarConcept": true,
+      "tags": ["FUEL SALT", "HEAT EXCHANGER", "NANOFLUID LOOP", "TURBINE", "GENERATOR", "AIR COOLER"],
+      "kid": "The glowing salt makes heat. The heat jumps into a second liquid, a coolant. The coolant heats a fluid that spins a wheel. The wheel turns a generator, and the generator makes electricity.",
+      "engineer": "Fuel salt (about 700 C) passes heat through a shell-and-tube exchanger to a secondary liquid-metal nanofluid loop, which heats the working fluid for a turbine and generator. Waste heat leaves through air-cooled fins on the roof. Target output: 10 MW electric."
+    },
+    {
+      "id": "act-06",
+      "index": 6,
+      "title": "THORIUM BECOMES FUEL",
+      "vh": 150,
+      "backdropWords": ["Th"],
+      "tokens": ["TH-232", "TH-233", "PA-233", "U-233"],
+      "arrows": ["+ NEUTRON", "22 MINUTES", "27 DAYS"],
+      "axisTicks": ["1 min", "1 hour", "1 day", "100 days"],
+      "tag": "URANIUM SEED: THE MATCH THAT LIGHTS THE FIRE",
+      "kid": "Thorium cannot split by itself. But it can catch a neutron and change. After a while it becomes uranium-233, which can split. So thorium is fuel that the reactor makes for itself. A small uranium seed lights the first fire.",
+      "engineer": "Th-232 captures a neutron to become Th-233, which beta-decays (about 22 minutes) to Pa-233, which beta-decays (about 27 days) to fissile U-233. Pa-233 sits in the middle; its 27-day delay shapes reactor behaviour and is why safeguards matter."
+    },
+    {
+      "id": "act-07",
+      "index": 7,
+      "title": "IT TURNS ITSELF DOWN",
+      "vh": 150,
+      "backdropWords": ["SLOWS"],
+      "sliderLabel": "TEMPERATURE",
+      "chartLabel": "POWER",
+      "disclaimer": "TEACHING MODEL, NOT A REACTOR-PHYSICS SIMULATION.",
+      "kid": "If the reactor gets too hot, the salt spreads out and the atoms jiggle harder. Fewer neutrons find their targets, so the reactor slows down by itself. No computer. No person. Just physics.",
+      "engineer": "Negative temperature coefficient: thermal expansion pushes fuel out of the core, and Doppler broadening raises neutron capture in fertile material. Both reduce reactivity as temperature rises."
+    },
+    {
+      "id": "act-08",
+      "index": 8,
+      "title": "CUT THE POWER",
+      "vh": 300,
+      "backdropWords": ["CUT THE POWER"],
+      "leverLabel": "CUT THE POWER",
+      "resetLabel": "RESET",
+      "stampLabel": "SAFE",
+      "statusLines": [
+        "POWER LOST",
+        "FAN STOPPING",
+        "PLUG WARMING",
+        "PLUG MELTING",
+        "FUEL DRAINING",
+        "TANKS FILLING",
+        "REACTION STOPPED",
+        "SAFE. NO POWER. NO PUMPS. NO PEOPLE."
+      ],
+      "kid": "Imagine an ice cube holding a door shut. A fan keeps the ice cube frozen. If the power goes out, the fan stops, the ice melts, and the door opens. Everything slides down into tanks where it cools off safely. No button. No person. Just physics.",
+      "engineer": "A salt plug is held solid by a forced-air cooling jacket. On loss of power the fan stops, decay heat remelts the plug, and gravity drains the fuel salt into passively cooled tanks whose geometry keeps the system subcritical.",
+      "timingNote": "REAL TIMING DEPENDS ON ENGINEERING NOT YET DECIDED.",
+      "sidebar": {
+        "title": "WHY SKINNY TANKS?",
+        "kid": "In 1958, at Oak Ridge in Tennessee, a uranium liquid was poured into a wide drum by mistake and a chain reaction started. Wide shapes keep neutrons in. Skinny pipes let them escape. Our tanks are skinny on purpose.",
+        "engineer": "Y-12, June 16, 1958: enriched uranyl nitrate solution leaked during maintenance and was drained into a wide 55-gallon drum, which went critical because neutrons stayed in. Slender, spaced tanks let neutrons leak out.",
+        "verifyNote": "DETAILS TO VERIFY AGAINST LOS ALAMOS REPORT LA-13638."
+      }
+    },
+    {
+      "id": "act-09",
+      "index": 9,
+      "title": "A SKIN TOUGHER THAN METAL",
+      "vh": 250,
+      "backdropWords": ["SKIN"],
+      "illustrationLabel": "ILLUSTRATION. NOT MEASURED DATA.",
+      "kid": "Hot salt loves to eat metal, especially a metal called chromium. We need a skin that lasts 20 years. A new kind of mixed-metal alloy might do it. First we have to test it.",
+      "engineer": "Fluoride-salt corrosion is mostly chemical: chromium leaches along grain boundaries. The 1960s MSRE used Hastelloy-N, which performed well (tellurium embrittlement was the main concern). Our Ni-Mo-Cr high-entropy alloy, with nano-carbides pinning grain boundaries, must beat that benchmark.",
+      "steps": [
+        {
+          "num": "1",
+          "name": "PRINT",
+          "kid": "Print small test coins of the alloy with a laser and metal powder.",
+          "engineer": "Laser powder bed fusion: print HEA coupons."
+        },
+        {
+          "num": "2",
+          "name": "POLISH AND WEIGH",
+          "kid": "Polish them, weigh them, and take close-up pictures.",
+          "engineer": "Polish; baseline mass; SEM and EDS maps."
+        },
+        {
+          "num": "3",
+          "name": "SEAL IN SALT",
+          "kid": "Seal the coins in hot salt.",
+          "engineer": "Static FLiBe (LiF-BeF2) capsule in an inert glovebox."
+        },
+        {
+          "num": "4",
+          "name": "WAIT 3,000 HOURS",
+          "kid": "Keep them at 800 degrees for about four months, with rays shining on them.",
+          "engineer": "800 C for 3,000 h inside a gamma field."
+        },
+        {
+          "num": "5",
+          "name": "LOOK AGAIN",
+          "kid": "Weigh and photograph them again. How much metal got eaten?",
+          "engineer": "SEM and EDS: chromium depletion depth, micro-crack depth, mass loss."
+        }
+      ],
+      "notes": [
+        "BERYLLIUM SALT NEEDS SPECIALIST LABS.",
+        "THIS IS A PLAN. NO RESULTS YET."
+      ]
+    },
+    {
+      "id": "act-10",
+      "index": 10,
+      "title": "THE HONEST PART",
+      "vh": 120,
+      "backdropWords": ["HONEST"],
+      "columns": [
+        {
+          "heading": "GOOD",
+          "items": [
+            "Steady, clean power where fuel trucks cannot go.",
+            "Substantially less long-lived waste than uranium fuel.",
+            "No high-pressure core to burst."
+          ]
+        },
+        {
+          "heading": "CAREFUL",
+          "items": [
+            "One material made along the way, protactinium-233, could be misused if nobody watched. It has to be monitored and sealed.",
+            "Used loops need special clean-up when the plant retires."
+          ]
+        },
+        {
+          "heading": "NOT SOLVED YET",
+          "items": [
+            "20 sealed years of fission-product build-up, including xenon.",
+            "Whether the alloy liner survives. That is what the test is for.",
+            "Safeguards and licensing for a unit that ships by truck.",
+            "Safe, affordable decommissioning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act-11",
+      "index": 11,
+      "title": "HOW WE GOT HERE",
+      "vh": 150,
+      "backdropWords": ["HISTORY"],
+      "markers": [
+        { "year": "1942", "name": "CHICAGO PILE-1", "text": "The first chain reaction." },
+        { "year": "1951", "name": "EBR-I", "text": "The first electricity from a nuclear reactor." },
+        { "year": "1954", "name": "AIRCRAFT REACTOR EXPERIMENT", "text": "A molten-salt reactor runs for the first time, at Oak Ridge." },
+        { "year": "1965 to 1969", "name": "MOLTEN SALT REACTOR EXPERIMENT", "text": "Oak Ridge ran liquid fuel for years, championed by Alvin Weinberg. It worked. Money and politics, not the salt, ended the program." },
+        { "year": "1970s to 2000s", "name": "WATER-COOLED ERA", "text": "Water-cooled reactors became the standard." },
+        { "year": "2010s TO NOW", "name": "SMALL MODULAR REACTORS", "text": "Factory-built reactors get smaller." },
+        { "year": "2036 AND BEYOND", "name": "THORISHIELD", "text": "A concept, ten years or more away." }
+      ]
+    }
+  ],
+  "outro": {
+    "vh": 100,
+    "headline": "TAKE IT APART.",
+    "links": [
+      { "label": "EXPLORE THE MACHINE", "href": "/explore" },
+      { "label": "READ THE DRAWINGS", "href": "/drawings" }
+    ],
+    "footerText": "CONCEPT DESIGN. EDUCATIONAL USE.",
+    "footerLinkLabel": "GLOSSARY AND SOURCES",
+    "footerLinkHref": "/reference"
+  }
+}

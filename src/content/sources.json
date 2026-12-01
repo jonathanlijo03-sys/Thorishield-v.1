@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "id": "haubenreich-1970",
+      "citation": "Haubenreich, P. N., and J. R. Engel, 'Experience with the Molten-Salt Reactor Experiment', Nuclear Applications and Technology 8(2), 1970, pp. verify."
+    },
+    {
+      "id": "macpherson-1985",
+      "citation": "MacPherson, H. G., 'The Molten Salt Adventure', Nuclear Science and Engineering 90, 1985, pp. verify."
+    },
+    {
+      "id": "la-13638",
+      "citation": "McLaughlin, T. P., et al., 'A Review of Criticality Accidents', Los Alamos National Laboratory report LA-13638, 2000, pp. verify."
+    },
+    {
+      "id": "iaea-1450",
+      "citation": "International Atomic Energy Agency, IAEA-TECDOC-1450, 'Thorium fuel cycle: potential benefits and challenges', 2005, pp. verify."
+    },
+    {
+      "id": "ornl-4541",
+      "citation": "Robertson, R. C., ed., ORNL-4541, molten-salt breeder reactor design study, Oak Ridge National Laboratory, 1971, pp. verify."
+    },
+    {
+      "id": "iso-668",
+      "citation": "International Organization for Standardization, ISO 668, 'Series 1 freight containers — Classification, dimensions and ratings'."
+    },
+    {
+      "id": "wna-msr",
+      "citation": "World Nuclear Association, 'Molten Salt Reactors' information page."
+    }
+  ],
+  "about": "ThoriShield is an educational concept exhibit explaining molten-salt thorium micro-reactor principles. It was built with AI assistance, uses concept design values rather than engineering measurements, and runs entirely in your browser with no tracking, no cookies, and no third-party code."
+}
